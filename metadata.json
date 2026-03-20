@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Capabilities Showcase",
+  "description": "A comprehensive demonstration of Gemini API capabilities including Chat, Vision, Function Calling, Structured Output, TTS, and more using the VibeLand proxy.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
